@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.env.*
+.streamlit/secrets.toml
+*.DS_Store
+.idea/
+.vscode/
+EOF
